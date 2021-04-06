@@ -178,5 +178,3 @@ _ 💡 A good security practice is to put the data directory outside of the Next
 Select Finish Setup and you should see a web interface of NextCloud similar the screenshot below:
 
 ![image](https://user-images.githubusercontent.com/70721251/113741717-ee93ea80-96cf-11eb-94f9-1faa4bc493d1.png)
-
-DEMONSTRATION
