@@ -10,7 +10,7 @@ NextCloud is a client-server software that can be used for creating and hosting 
 
 **ubuntu2-group3** 10.0.5.122/24
 
-**ubuntu3-group3 **10.0.5.123/24
+**ubuntu3-group3** 10.0.5.123/24
 
 **cent7a** 10.0.5.154/24
 
